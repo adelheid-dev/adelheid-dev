@@ -15,10 +15,9 @@
 </p>
 
 ---🚀 Sobre mim
+
 💻 Graduanda em Engenharia de Software na Universidade Católica de Brasília (UCB) — atualmente no 5º semestre.
-
 🧠 Interessada em computação científica, neurociência computacional, modelagem matemática e aplicações aeroespaciais.
-
 ☕ Gosto de entender a fundo a lógica por trás dos sistemas e de construir soluções bem estruturadas.
 
 
